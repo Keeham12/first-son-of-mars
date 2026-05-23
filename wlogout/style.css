@@ -1,0 +1,74 @@
+
+* {
+	background-image: none;
+	box-shadow: none;
+}
+
+window {
+  font-family: FiraCode Nerd Font, monospace;
+  font-size: 14pt;
+	background-color: rgba(12, 12, 12, 0.274);
+}
+
+button {
+    background-color: rgba(219, 18, 18, 0.144);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 25%;
+    border: 2px solid rgba(231, 233, 236, 0.3);
+    border-radius: 15px;
+    color: #cdd6f4;
+    margin: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+button:focus,
+button:active,
+button:hover {
+    background-color: rgba(179, 32, 6, 0.479);
+    border: 2px solid rgb(164, 165, 167);
+    outline: none;
+}
+
+#shutdown {
+    background-image: image(url("./icons/power.png"));
+}
+#shutdown:hover {
+  background-image: image(url("./icons/power-hover.png"));
+}
+
+#logout {
+    background-image: image(url("./icons/logout.png"));
+
+}
+#logout:hover {
+  background-image: image(url("./icons/logout-hover.png"));
+}
+
+#suspend {
+    background-image: image(url("./icons/sleep.png"));
+}
+#suspend:hover {
+  background-image: image(url("./icons/sleep-hover.png"));
+}
+
+#reboot {
+    background-image: image(url("./icons/restart.png"));
+}
+#reboot:hover {
+  background-image: image(url("./icons/restart-hover.png"));
+}
+
+#lock {
+    background-image: image(url("./icons/lock.png"));
+}
+#lock:hover {
+  background-image: image(url("./icons/lock-hover.png"));
+}
+
+#hibernate {
+    background-image: image(url("./icons/hibernate.png"));
+}
+#hibernate:hover {
+  background-image: image(url("./icons/hibernate-hover.png"));
+}
